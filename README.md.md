@@ -17,8 +17,8 @@ The collections contained in this repository are organized under this scheme:
 2. ## [Styles](#styles-1)
 3. ## [Static](#static-1)
 4. ## [Uploads](#uploads-1)
-5. ## [Datasets]
-6. ## [Tilequery]
+5. ## [Datasets](#datasets-1)
+6. ## [Tilequery](#tilequery-1)
 7. ## [Tilesets]
 8. ## [Geocoding]
 9. ## [Directions]
@@ -116,3 +116,50 @@ The Mapbox Tilequery API allows you to retrieve data about specific features fro
 
 [TILEQUERY End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJnM)                      
 [TILEQUERY API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Tilequery.postman_collection.json)
+
+## Tilesets
+The Mapbox Tilesets API supports reading metadata for raster and vector tilesets. To request tiles, consult the Maps API.
+
+1. ###  **List tilesets** - Lists all tilesets for an account.
+
+[TILESETS End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJnN)                      
+[TILESETS API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Tilesets.postman_collection.json)
+
+## Geocoding
+The Mapbox Geocoding? API does two things: forward geocoding and reverse geocoding.
+
+Forward geocoding lets you convert location text into geographic coordinates, turning 2 Lincoln Memorial Circle NW into -77.050,38.889.
+
+1. ###  **Search for places** - This is often called forward geocoding. Request feature data that best matches the input {query} text. The response includes one or more results ordered by relevance.
+2. ###  **Retrieve places near a location** - This is often called reverse geocoding. Request feature data located at the input {longitude},{latitude} coordinates. The response includes at most one result from each type, unless the limit parameter was used in the request.
+3. ###  **Batch requests** - This feature is only available with the mapbox.places-permanent mode.
+Batch requests have the same parameters as normal requests, but can include more than one query by separating queries with the ; character. Each query should be URL encoded, but the ; character should not be encoded and should be included verbatim.
+4. ###  **POI categories** - POI category search supports forward geocoding? requests of poi feature types in a queried category. Using the proximity query parameter with POI category search returns points of interest local to a provided location; for example, restaurants near a user. Any category that is returned in the properties.category property of the response object is supported.
+
+[GEOCODING End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJnR)                      
+[GEOCODING API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Geocoding.postman_collection.json)
+
+## Directions
+The Mapbox Directions API will show you how to get where you're going. With the Directions API, you can:
+
+. calculate optimal driving, walking, and cycling routes
+. produce turn-by-turn instructions
+. produce routes with up to 25 coordinates anywhere on earth
+
+
+1. ###  **Retrieve directions** - Retrieve directions
+
+
+[DIRECTIONS End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJnS)                      
+[DIRECTIONS API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Directions.postman_collection.json)
+
+## Map Matching
+The Mapbox Map Matching API snaps fuzzy, inaccurate traces from a GPS unit or a phone to the OpenStreetMap? road and path network using the Directions API. This produces clean paths that can be displayed on a map or used for other analysis.
+
+1. ###  **Retrieve a match** - Returns a path on the road and path network closest to the input traces.
+2. ###  **Retrieve a match - Using HTTP POST** - Returns a path on the road and path network closest to the input traces.
+
+
+[Map Matching End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJnT)                      
+[Map Matching API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Map%20Matching.postman_collection.json)
+
