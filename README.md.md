@@ -41,3 +41,6 @@ The Mapbox Maps API supports reading raster tilesets, vector tilesets, and Mapbo
 3. ###  **Retrieve features from Mapbox Editor projects** - Retrieve vector features from Mapbox Editor projects as GeoJSON or KML. GeoJSON returns a FeatureCollection with features that conform to the simplestyle-spec
 4. ###  **Retrieve TileJSON metadata** - Returns TileJSON metadata for a tileset. This is an object that describes a map's resources, like tiles, markers, and UTFGrid, as well as its name, description, and centerpoint.
 5. ### **Retrieve a standalone marker** - Request a single marker? image without any background map.
+
+[MAPS End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJda)                      
+[MAPS API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Maps.postman_collection.json)
