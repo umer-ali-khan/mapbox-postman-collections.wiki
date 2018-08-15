@@ -11,3 +11,33 @@ These examples have been created for use with the Postman utility. Postman is a 
 To import the collection, first clone this repository, then open the Postman utility and select the Import option. Select the Folder tab from the dialog and drag and drop the cloned repository folder into the target.
 
 The collections contained in this repository are organized under this scheme:
+
+# [REST APIs](#rest-apis)
+1. ## [Maps](#maps)
+2. ## [Styles]
+3. ## [Static]
+4. ## [Uploads]
+5. ## [Datasets]
+6. ## [Tilequery]
+7. ## [Tilesets]
+8. ## [Geocoding]
+9. ## [Directions]
+10. ## [Map Matching]
+11. ## [Matrix]
+12. ## [Optimization]
+13. ## [Tokens]
+14. ## [Analytics]
+
+
+
+# REST APIs
+The Mapbox web services APIs allow for programmatic access to Mapbox tools and services. Use these APIs to retrieve information about your account, upload and change resources, and use core Mapbox tools, like geocoding and directions.
+
+## Maps
+The Mapbox Maps API supports reading raster tilesets, vector tilesets, and Mapbox Editor project features. Tilesets can be retrieved as images, TileJSON, or HTML slippy maps for embedding. Mapbox Editor project features can be retrieved as GeoJSON or KML.
+
+1. ###  **Retrieve tiles** - Returns a image tile, vector tile, or UTFGrid in the specified format.****
+2. ###  **Retrieve an HTML slippy map** - Returns an HTML slippy map for sharing or embedding.
+3. ###  **Retrieve features from Mapbox Editor projects** - Retrieve vector features from Mapbox Editor projects as GeoJSON or KML. GeoJSON returns a FeatureCollection with features that conform to the simplestyle-spec
+4. ###  **Retrieve TileJSON metadata** - Returns TileJSON metadata for a tileset. This is an object that describes a map's resources, like tiles, markers, and UTFGrid, as well as its name, description, and centerpoint.
+5. ### **Retrieve a standalone marker** - Request a single marker? image without any background map.
