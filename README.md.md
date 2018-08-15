@@ -74,3 +74,17 @@ Static maps are standalone images that can be displayed on web and mobile device
 
 [STATIC End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJhy)                      
 [STATIC API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Static.postman_collection.json)
+
+## Uploads
+The Mapbox Uploads API transforms geographic data into tilesets that can be used with maps and geographic applications. Given a wide variety of geospatial formats, it normalizes projections and generates tiles at multiple zoom levels to make data viewable on the web.
+
+The upload workflow begins with a file and ends with a tileset?, or if you have invalid data, an error.
+
+1. ###  **Retrieve S3 credentials** - Mapbox provides an Amazon S3 bucket to stage your file while your upload is processed. Uploads must be staged in this bucket before being uploaded to your Mapbox account. You can retrieve temporary credentials from this endpoint.
+2. ###  **Create an upload** - Once you've used the temporary S3 credentials to transfer your file to Mapbox's staging bucket, you can trigger the generation of a tileset given the file's URL and a destination tileset ID.
+3. ###  **Retrieve upload status** - Upload processing is fast but not immediate. Once an upload is created, you can track its status. Uploads have a progress property that will start at 0 and end at 1 when an upload is complete. If there's an error processing an upload, the error property will include an error message.
+4. ###  **Retrieve recent upload statuses** - You can retrieve multiple upload statuses at the same time, sorted by the most recently created. This request returns the same information as individual upload status, but for all recent uploads. The list is limited to 1MB of JSON.
+5. ###  **Remove an upload** - Remove a completed upload status from the upload listing.
+
+[UPLOADS End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJi1)                      
+[UPLOADS API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Uploads.postman_collection.json)
