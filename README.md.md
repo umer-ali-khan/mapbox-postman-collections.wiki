@@ -88,3 +88,17 @@ The upload workflow begins with a file and ends with a tileset?, or if you have 
 
 [UPLOADS End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJi1)                      
 [UPLOADS API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Uploads.postman_collection.json)
+
+## Datasets
+A dataset is an editable collection of GeoJSON features. The Datasets API offers persistent storage for custom geographic data and supports reading, creating, updating, and removing features. The goal of this API is to let you manage your geodata using Mapbox. To serve this data at scale, convert your dataset? into a tileset? using the Uploads API.
+
+1. ###  **List datasets** - List datasets
+2. ###  **Create dataset** - Creates a new, empty dataset
+3. ###  **Retrieve a dataset** - Retrieve a dataset
+4. ###  **Update a dataset** - Update a dataset
+5. ###  **Delete a dataset** - Deletes a dataset, including all features it contains.
+6. ###  **List features** - List features in a dataset?. The response body will be a GeoJSON FeatureCollection.
+5. ###  **Insert or update a feature** - Inserts or updates a feature in a dataset. If there's already a feature with the given ID in the dataset, it will be replaced. If there isn't a feature with that ID, a new feature is created.
+
+[UPLOADS End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJi1)                      
+[UPLOADS API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Uploads.postman_collection.json)
