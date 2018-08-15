@@ -19,11 +19,11 @@ The collections contained in this repository are organized under this scheme:
 4. ## [Uploads](#uploads-1)
 5. ## [Datasets](#datasets-1)
 6. ## [Tilequery](#tilequery-1)
-7. ## [Tilesets]
-8. ## [Geocoding]
-9. ## [Directions]
-10. ## [Map Matching]
-11. ## [Matrix]
+7. ## [Tilesets](#tilesets-1)
+8. ## [Geocoding](#geocoding-1)
+9. ## [Directions](#directions-1)
+10. ## [Map Matching](#map-matching-1)
+11. ## [Matrix](#matrix-1)
 12. ## [Optimization]
 13. ## [Tokens]
 14. ## [Analytics]
@@ -163,3 +163,17 @@ The Mapbox Map Matching API snaps fuzzy, inaccurate traces from a GPS unit or a 
 [Map Matching End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJnT)                      
 [Map Matching API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Map%20Matching.postman_collection.json)
 
+## Matrix
+The Matrix API returns travel times between many points.
+
+For example, given 3 locations A, B, and C, the Matrix API will return a matrix of all travel times in seconds between the locations:
+
+A	B	C
+A	A → A	A → B	A → C
+B	B → A	B → B	B → C
+C	C → A	C → B	C → C
+
+1. ###  **Retrieve a matrix** - Returns a duration and/or distance matrix showing travel times and distances between coordinates.
+
+[Matrix End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJrj)                      
+[Matrix API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Matrix.postman_collection.json)
