@@ -14,7 +14,7 @@ The collections contained in this repository are organized under this scheme:
 
 # [REST APIs](#rest-apis)
 1. ## [Maps](#maps-1)
-2. ## [Styles]
+2. ## [Styles](#styles-1)
 3. ## [Static]
 4. ## [Uploads]
 5. ## [Datasets]
@@ -57,6 +57,7 @@ The Mapbox Styles API lets you read and change map styles, fonts, and images. Th
 6. ### **Retrieve a sprite image or JSON** - Retrieves a sprite image or JSON document.
 7. ### **Add new image to sprite** - Adds a new image to an existing sprite.
 8. ### **Delete image from sprite** - Deletes an image from an existing sprite.
+9. ### **Embed a Style** - Request embeddable HTML suitable for fullscreen map displays or for inserting into blog posts and articles as <iframe> content.
 
 [STYLES End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJhv)                      
 [STYLES API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Styles.postman_collection.json)
