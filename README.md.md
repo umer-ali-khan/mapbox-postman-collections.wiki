@@ -44,3 +44,19 @@ The Mapbox Maps API supports reading raster tilesets, vector tilesets, and Mapbo
 
 [MAPS End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJda)                      
 [MAPS API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Maps.postman_collection.json)
+
+
+## Styles
+The Mapbox Styles API lets you read and change map styles, fonts, and images. This API is the basis for Mapbox Studio, our cartography software.
+
+1. ###  **List Styles** - Retrieve a list of styles for an account. This endpoint does not return full styles, but returns style metadata.
+2. ###  **Create a style** - Creates a style in your account.
+3. ###  **Update a Style** - Updates an existing style in your account with new content.
+4. ###  **Delete a Style** - Deletes a style. All sprites that belong to this style will also be deleted, and the style will no longer be available.
+5. ### **Retrieve font glyph ranges** - Glyph ranges are usually not of interest unless you're building a map renderer, but this is the endpoint where you can access them.
+6. ### **Retrieve a sprite image or JSON** - Retrieves a sprite image or JSON document.
+7. ### **Add new image to sprite** - Adds a new image to an existing sprite.
+8. ### **Delete image from sprite** - Deletes an image from an existing sprite.
+
+[STYLES End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJhv)                      
+[STYLES API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Styles.postman_collection.json)
