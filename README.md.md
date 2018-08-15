@@ -98,7 +98,21 @@ A dataset is an editable collection of GeoJSON features. The Datasets API offers
 4. ###  **Update a dataset** - Update a dataset
 5. ###  **Delete a dataset** - Deletes a dataset, including all features it contains.
 6. ###  **List features** - List features in a dataset?. The response body will be a GeoJSON FeatureCollection.
-5. ###  **Insert or update a feature** - Inserts or updates a feature in a dataset. If there's already a feature with the given ID in the dataset, it will be replaced. If there isn't a feature with that ID, a new feature is created.
+7. ###  **Insert or update a feature** - Inserts or updates a feature in a dataset. If there's already a feature with the given ID in the dataset, it will be replaced. If there isn't a feature with that ID, a new feature is created.
+8. ###  **Retrieve a feature** - Retrieves a feature in a dataset.
+9. ###  **Delete a feature** - Removes a feature from a dataset.
 
-[UPLOADS End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJi1)                      
-[UPLOADS API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Uploads.postman_collection.json)
+[DATASET End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJnL)                      
+[DATASET API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Datasets.postman_collection.json)
+
+## Tilequery
+The Mapbox Tilequery API allows you to retrieve data about specific features from a vector tileset?, based on a given latitude and longitude?. With the Tilequery API, you can:
+
+. Query for features within a given radius
+. Do point in polygon queries
+. Query multiple composited layers
+
+1. ###  **Retrieve features from vector tiles** - The URL parameters for a request to the Mapbox Tilequery API are the map_id being queried and the specified {longitude}, {latitude} pair.
+
+[TILEQUERY End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJnM)                      
+[TILEQUERY API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Tilequery.postman_collection.json)
