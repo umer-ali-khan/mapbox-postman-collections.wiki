@@ -166,12 +166,6 @@ The Mapbox Map Matching API snaps fuzzy, inaccurate traces from a GPS unit or a 
 ## Matrix
 The Matrix API returns travel times between many points.
 
-For example, given 3 locations A, B, and C, the Matrix API will return a matrix of all travel times in seconds between the locations:
-
-A	B	C
-A	A → A	A → B	A → C
-B	B → A	B → B	B → C
-C	C → A	C → B	C → C
 
 1. ###  **Retrieve a matrix** - Returns a duration and/or distance matrix showing travel times and distances between coordinates.
 
