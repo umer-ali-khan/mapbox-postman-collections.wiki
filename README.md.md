@@ -171,3 +171,15 @@ The Matrix API returns travel times between many points.
 
 [Matrix End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJrj)                      
 [Matrix API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Matrix.postman_collection.json)
+
+## Optimization
+The Optimization API returns a duration-optimized route between the input coordinates. This is also known as solving the Traveling Salesperson Problem. A typical use case for this API is planning the route for deliveries in a city. A route can be retrieved for car driving, bicycling and walking or hiking.
+
+1. ###  **Retrieve an optimization** - The {profile} parameter of your request should be a Mapbox Directions routing profile ID. The following IDs are supported:
+
+. mapbox/driving for car trips
+. mapbox/walking for pedestrian and hiking trips
+. mapbox/cycling for bicycle trips
+
+[Optimization End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJrm)                      
+[Optimization API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Optimization.postman_collection.json)
