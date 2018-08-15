@@ -13,7 +13,7 @@ To import the collection, first clone this repository, then open the Postman uti
 The collections contained in this repository are organized under this scheme:
 
 # [REST APIs](#rest-apis)
-1. ## [Maps](#maps)
+1. ## [Maps](#maps-1)
 2. ## [Styles]
 3. ## [Static]
 4. ## [Uploads]
@@ -36,7 +36,7 @@ The Mapbox web services APIs allow for programmatic access to Mapbox tools and s
 ## Maps
 The Mapbox Maps API supports reading raster tilesets, vector tilesets, and Mapbox Editor project features. Tilesets can be retrieved as images, TileJSON, or HTML slippy maps for embedding. Mapbox Editor project features can be retrieved as GeoJSON or KML.
 
-1. ###  **Retrieve tiles** - Returns a image tile, vector tile, or UTFGrid in the specified format.****
+1. ###  **Retrieve tiles** - Returns a image tile, vector tile, or UTFGrid in the specified format.
 2. ###  **Retrieve an HTML slippy map** - Returns an HTML slippy map for sharing or embedding.
 3. ###  **Retrieve features from Mapbox Editor projects** - Retrieve vector features from Mapbox Editor projects as GeoJSON or KML. GeoJSON returns a FeatureCollection with features that conform to the simplestyle-spec
 4. ###  **Retrieve TileJSON metadata** - Returns TileJSON metadata for a tileset. This is an object that describes a map's resources, like tiles, markers, and UTFGrid, as well as its name, description, and centerpoint.
