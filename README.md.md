@@ -16,7 +16,7 @@ The collections contained in this repository are organized under this scheme:
 1. ## [Maps](#maps-1)
 2. ## [Styles](#styles-1)
 3. ## [Static](#static-1)
-4. ## [Uploads]
+4. ## [Uploads](#uploads-1)
 5. ## [Datasets]
 6. ## [Tilequery]
 7. ## [Tilesets]
