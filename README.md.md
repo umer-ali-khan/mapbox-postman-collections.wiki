@@ -24,9 +24,9 @@ The collections contained in this repository are organized under this scheme:
 9. ## [Directions](#directions-1)
 10. ## [Map Matching](#map-matching-1)
 11. ## [Matrix](#matrix-1)
-12. ## [Optimization]
-13. ## [Tokens]
-14. ## [Analytics]
+12. ## [Optimization](#optimization-1)
+13. ## [Tokens](#tokens-1)
+14. ## [Analytics](#analytics-1)
 
 
 
@@ -183,3 +183,25 @@ The Optimization API returns a duration-optimized route between the input coordi
 
 [Optimization End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJrm)                      
 [Optimization API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Optimization.postman_collection.json)
+
+## Tokens
+An access token, referred to hereafter as 'token', grants access to Mapbox resources on behalf of a user. All accounts have a public token by default. Additional tokens can be created to grant additional, or more limited, privileges.
+
+1. ###  **List tokens** - Lists all tokens for an account.
+2. ###  **Create token** - Creates a new token.
+3. ###  **Create temporary token** - Creates a new temporary token that automatically expires at a fixed time.
+4. ###  **Update a token** - Update note or scopes in a token's metadata.
+5. ###  **Delete a token** - Revoke a token's authorization, removing its access to Mapbox APIs. This is the same as deleting a token. Applications using the revoked token will need to get a new access token? before they can access Mapbox APIs.
+6. ###  **Retrieve a token** - Check if a token is valid. If the token is invalid an explanation of why is returned as the code property.
+7. ###  **List scopes** - List scopes for a user. All potential scopes a user has access to are listed.
+
+[Tokens End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJrq)                      
+[Tokens API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Tokens.postman_collection.json)
+
+## Analytics
+The Mapbox Analytics API returns API usage for services by resource. For example, it can calculate the number of geocoding requests made in a week with a specific access token.
+
+1. ###  **Retrieve analytics** - Returns the request counts per day for given resource and period.
+
+[Analytics End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJrs)                      
+[Analytics API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Analytics.postman_collection.json)
