@@ -71,3 +71,6 @@ Static maps are standalone images that can be displayed on web and mobile device
 1. ###  **Retrieve a static map from a style** - In contrast to the legacy Static API, this API supports pitch, bearing, and decimal zoom levels.
 2. ###  **Retrieve raster tiles from styles** - Retrieve 512x512 or 256x256 pixel raster tiles from a Mapbox Studio style.
 3. ###  **Retrieve a map's WMTS document** - Mapbox supports access via the WMTS standard, which lets you use maps with desktop and online GIS software like ArcMap and QGIS.
+
+[STATIC End Points - RUN IN POSTMAN](https://documenter.getpostman.com/view/5039671/RWTmvJhy)                      
+[STATIC API Endpoints Collection - Download](https://github.com/umer-ali-khan/mapbox-postman-collections/blob/master/MapBox%20-%20Static.postman_collection.json)
